@@ -1,0 +1,5 @@
+name,country,ship_type,lat,lon,mmsi,imo,destination,speed_knots,draught,gross_ton,deadweight,year_built,zone,scraped_at
+PICASSO,Cook Islands,Sailing vessel,6.70854,72.89907,518999292,0,,0.0,,0,0,0,arabian_sea,2026-03-27 15:18 UTC
+SY SPIRIT,Australia,Pleasure craft,6.70733,72.90055,503145140,0,,0.0,,0,0,0,arabian_sea,2026-03-27 15:19 UTC
+JAMALA,United Kingdom (UK),Sailing vessel,7.04415,72.99416,232034215,0,,6.6,,0,0,0,arabian_sea,2026-03-27 15:19 UTC
+MSV M FJEFFREY.,India,Cargo ship,6.62173,73.05782,419801755,0,MALE TO ANIMATHU,0.2,,0,0,0,arabian_sea,2026-03-27 15:19 UTC

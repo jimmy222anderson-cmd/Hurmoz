@@ -1,0 +1,26 @@
+--- request header ---
+GET /v0/stream HTTP/1.1
+Upgrade: websocket
+Host: stream.aisstream.io
+Origin: https://stream.aisstream.io
+Sec-WebSocket-Key: AJVKS3F7WxmVCQXHeMAmbg==
+Sec-WebSocket-Version: 13
+Connection: Upgrade
+
+
+-----------------------
+--- response header ---
+HTTP/1.1 101 Switching Protocols
+upgrade: websocket
+connection: Upgrade
+sec-websocket-accept: r3VAA3GvtQmhkfAvUH2ve4TUniM=
+date: Fri, 27 Mar 2026 14:49:35 GMT
+server: envoy
+-----------------------
+Websocket connected
+++Sent raw: b"\x81\xe7\xeb\x14\x9e\x15\x906\xdfE\xa2_\xfbl\xc9.\xbe7\x8a!\xfav\x8eq\xfas\xd9,\xabv\xde \xff!\xdf-\xa8&\x89'\xadv\xd3 \xafp\xd3r\xa6-\x8ar\xff#\xde-\xa9!\xc98\xbe7\xa9{\xeb{\x8f}\xf0r\xa9{\xe6p\x986\xa45\xb0O\xc5'\xdf:\xae9\xcb!\xa8;\xdbI\xb25\xb0&\xa8;\xde8\xbe \xd3:\xabH\xb6I\xe3"
+++Sent decoded: fin=1 opcode=1 data=b'{"APIKey": "a5dceedf285c54a44963b33c841e8f88afa65974", "BoundingBoxes": [[[24.0, 56.0], [26.5, 58.5]]]}'
+Connection to remote host was lost. - goodbye
+OPEN
+ERR: WebSocketConnectionClosedException WebSocketConnectionClosedException('Connection to remote host was lost.')
+CLOSE code=None msg=None

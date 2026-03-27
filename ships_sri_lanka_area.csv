@@ -1,0 +1,12 @@
+name,country,ship_type,lat,lon,mmsi,imo,destination,speed_knots,draught,gross_ton,deadweight,year_built,zone,scraped_at
+XIN TAI CANG,China,Container Ship,7.18825,78.00888,413166000,9320465,MY PKG,14.6,11.0,41482,52245,2008,sri_lanka_area,2026-03-27 15:19 UTC
+SELVAM NET 4 _92%,India,Fishing vessel,7.37051,78.04282,419199112,0,,0.3,,0,0,0,sri_lanka_area,2026-03-27 15:19 UTC
+K B VAZ NET BOAT,India,Fishing vessel,7.96743,78.04734,419825691,0,,3.2,,0,0,0,sri_lanka_area,2026-03-27 15:19 UTC
+ARUL_2_NET_4-88%,India,Unknown,7.59441,78.15353,419754404,0,,0.6,,0,0,0,sri_lanka_area,2026-03-27 15:19 UTC
+ARUL NET BOAT2,India,Fishing vessel,7.58599,78.20257,419549665,0,,2.6,,0,0,0,sri_lanka_area,2026-03-27 15:19 UTC
+SSL SABARIMALAI,India,General Cargo Ship,7.42135,78.34793,419001304,9223899,,11.1,9.7,12993,17477,2003,sri_lanka_area,2026-03-27 15:19 UTC
+ARUL_NET_5-81%,India,Unknown,7.99452,78.36438,419754398,0,,0.5,,0,0,0,sri_lanka_area,2026-03-27 15:19 UTC
+JEBAME JEYAM 1_97%,India,Fishing vessel,7.89749,78.42256,419740258,0,,0.0,,0,0,0,sri_lanka_area,2026-03-27 15:19 UTC
+JEBAMEJEYAM NET3-88%,India,Fishing vessel,7.6528,78.51822,419063942,0,,0.1,,0,0,0,sri_lanka_area,2026-03-27 15:19 UTC
+CARMELMOUNT NET3_62%,India,Fishing vessel,7.73502,78.69879,419732007,0,,0.1,,0,0,0,sri_lanka_area,2026-03-27 15:20 UTC
+ADEN NET6_70%,India,Fishing vessel,7.80092,78.69885,419180467,0,,0.1,,0,0,0,sri_lanka_area,2026-03-27 15:20 UTC
